@@ -6,7 +6,7 @@ import { useState, useEffect } from "react";
 const useSearchMovies = <T>(searchQuery: string):{data:T|null, error:Error|null, loading:boolean} => {
   const [data, setData] = useState<T | null>(null);
   const [error, setError] = useState<Error | null>(null);
-  const [loading, setLoading] = useState<boolean>(true);
+  const [loading, setLoading] = useState<boolean>(false);
 
   const ACCESS_TOKEN = import.meta.env.VITE_ACCESS_TOKEN as string;
   const BASE_URL = "https://api.themoviedb.org/3";
